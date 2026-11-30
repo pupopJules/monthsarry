@@ -771,22 +771,22 @@ footer {
         <div class="photo-grid">
 
             <div class="polaroid photo-card">
-                <img src="Dec1/images/photo1.jpg" alt="Memory 1">
+                <img src="Dec1/images/photo2.jpg" alt="Memory 1">
                 <p>Happy being with you♡</p>
             </div>
 
             <div class="polaroid photo-card rotate-left">
-                <img src="Dec1/images/photo2.jpg" alt="Memory 2">
+                <img src="Dec1/images/photo3.jpg" alt="Memory 2">
                 <p>My happy place</p>
             </div>
 
             <div class="polaroid photo-card rotate-right">
-                <img src="Dec1/images/photo3.jpg" alt="Memory 3">
+                <img src="Dec1/images/photo4.jpg" alt="Memory 3">
                 <p>Forever my favorite</p>
             </div>
 
             <div class="polaroid photo-card">
-                <img src="Dec1/images/photo4.jpg" alt="Memory 4">
+                <img src="Dec1/images/photo5.jpg" alt="Memory 4">
                 <p>Just you and me</p>
             </div>
 
